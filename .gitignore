@@ -1,0 +1,25 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.DS_Store
+
+# Backend
+gestor-finanzas/target/
+gestor-finanzas/*.jar
+gestor-finanzas/*.war
+gestor-finanzas/.mvn/
+gestor-finanzas/mvnw
+gestor-finanzas/mvnw.cmd
+gestor-finanzas/.idea/
+gestor-finanzas/.vscode/
+gestor-finanzas/*.iml
+gestor-finanzas/.classpath
+gestor-finanzas/.project
+gestor-finanzas/.settings/
+
+# General
+.DS_Store
+.idea/
+.vscode/
+*.log
